@@ -34,7 +34,7 @@ export const experience: Role[] = [
     period: "Mar 2026 – Present",
     summary:
       "AI consultancy. Client-facing engineering: discovery with stakeholders, scoping, and building and deploying production AI systems end to end.",
-    stack: ["Python", "FastAPI", "React", "PostgreSQL", "GCP", "Docker", "Claude API", "Gemini"],
+    stack: ["Python", "FastAPI", "React", "PostgreSQL", "GCP", "Vertex AI", "Docker", "Claude API", "Gemini"],
   },
   {
     title: "Product Manager & Data Science Intern",
@@ -42,8 +42,8 @@ export const experience: Role[] = [
     place: "San Francisco, remote",
     period: "Nov 2025 – Feb 2026",
     summary:
-      "Owned the AI feature roadmap and its success metrics, used product analytics to guide UX changes, and designed the LLM integration.",
-    stack: ["MCP", "RAG", "Product analytics"],
+      "Owned the AI feature roadmap and its success metrics, used product analytics to guide UX changes, and worked on the system design of the LLM integration.",
+    stack: ["System design", "RAG", "Product analytics"],
   },
   {
     title: "IT Intern",
