@@ -37,7 +37,7 @@ export const experience: Role[] = [
     stack: ["Python", "FastAPI", "React", "PostgreSQL", "GCP", "Docker", "Claude API", "Gemini"],
   },
   {
-    title: "Product Lead & AI Engineer (Internship)",
+    title: "Product Manager & Data Science Intern",
     company: "HypeOn AI",
     place: "San Francisco, remote",
     period: "Nov 2025 – Feb 2026",
