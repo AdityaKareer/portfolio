@@ -1,14 +1,17 @@
-This project is built with:
+# aditya-kareer portfolio
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Personal website of Aditya Kareer, AI Engineer in Stockholm.
 
+All copy lives in [`src/content.ts`](src/content.ts); the page is [`src/pages/Index.tsx`](src/pages/Index.tsx).
 
-Yes, you can!
+## Stack
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+React, TypeScript, Vite, Tailwind CSS. Deployed on Vercel.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Develop
+
+```bash
+npm install
+npm run dev      # http://localhost:8080
+npm run build    # production build in dist/
+```
